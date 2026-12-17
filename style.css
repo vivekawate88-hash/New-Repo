@@ -1,0 +1,31 @@
+
+/* styles.css */
+
+body {
+    /* Set a gradient background from purple to teal */
+    background: linear-gradient(to right, #6a3093, #a044ff, #00c9a7);
+
+    /* Set font style */
+    font-family: Arial, sans-serif;
+
+    /* Set text color to white */
+    color: white;
+
+    /* Remove default margin */
+    margin: 0;
+
+    /* Remove default padding */
+    padding: 0;
+
+    /* Enable flexbox layout */
+    display: flex;
+
+    /* Center content horizontally */
+    justify-content: center;
+
+    /* Center content vertically */
+    align-items: center;
+
+    /* Make body take full screen height */
+    height: 100vh;
+}
